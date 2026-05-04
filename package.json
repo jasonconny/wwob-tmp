@@ -6,6 +6,6 @@
     "preview": "wrangler BAK"
   },
   "devDependencies": {
-    "wrangler": "^3"
+    "wrangler": "^4.86.0"
   }
 }
