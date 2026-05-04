@@ -1,0 +1,6 @@
+name = "wwob-tmp"
+compatibility_date = "2025-05-04"
+account_id = "9166eee081850be3de4809d196801105"
+
+[assets]
+directory = "public"

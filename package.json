@@ -1,0 +1,11 @@
+{
+  "name": "wwob-tmp",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "preview": "wrangler BAK"
+  },
+  "devDependencies": {
+    "wrangler": "^3"
+  }
+}
